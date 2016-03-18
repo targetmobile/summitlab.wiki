@@ -10,8 +10,7 @@ Select the 'Summit Lab 027' from the dropdown and click on **Manage App Settings
 
 Scroll down to 'SDK Target Options'. You will see two fields like this. 
 
-![](https://dl.dropboxusercontent.com/u/317781/L327%20Images/L327-L1-I1.png)
-
+![](https://github.com/targetmobile/summitlab/blob/master/L327-Images/L327-L1-I1.png?raw=true)
 
 
 
