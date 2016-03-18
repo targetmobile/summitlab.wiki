@@ -16,3 +16,5 @@ Target Location is the content that shows below the register button. This partic
 Success Metric is the action performed by the user where the user taps the register button. 
 
 ### Task 2 : Understand how Target works in the SDK
+
+![](https://github.com/targetmobile/summitlab/blob/master/L327-Images/L327-L2-how-target-works.png?raw=true)
