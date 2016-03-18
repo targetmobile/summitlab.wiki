@@ -10,12 +10,12 @@ Now that you have downloaded the app and verified that it is running properly in
 
 * Scroll down to 'SDK Target Options'. You will see two fields like this. 
 
-![](https://github.com/targetmobile/summitlab/blob/master/L327-Images/L327-L1-I1.png?raw=true)
+![](https://github.com/targetmobile/summitlab/blob/master/L327-Images/L327-L1-client-code.png?raw=true)
 
 The clientcode is specific to your Target account and it is generally provided during the on-boarding process.
 
 *  You can find the SDKs for different platforms at the bottom of this screen. 
 
-![](https://github.com/targetmobile/summitlab/blob/master/L327-Images/L327-L1-I2.png?raw=true)
+![](https://github.com/targetmobile/summitlab/blob/master/L327-Images/L327-L1-sdk.png?raw=true)
 
 **This task is for your understanding. The 4.8.6 iOS SDK is already configured with the Target clientcode and installed in the app that you just downloaded**
