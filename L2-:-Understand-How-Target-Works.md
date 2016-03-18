@@ -11,9 +11,8 @@ The Adobe Mobile SDK contacts the Target server to get the content along with ot
 
 In this image
 
-Target Location is the content that shows below the register button. Here the user is offered free shipping. 
+Target Location is the content that shows below the register button. This particular user is offered free shipping until 6 PM. This location can be reused across multiple Target activities to run A/B tests and personalization. 
 
 Success Metric is the action performed by the user where the user taps the register button. 
-
 
 ### Task 2 : Understand how Target works in the SDK
