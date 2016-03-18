@@ -18,14 +18,4 @@ The clientcode is specific to your Target account and it is generally provided d
 
 ![](https://github.com/targetmobile/summitlab/blob/master/L327-Images/L327-L1-I2.png?raw=true)
 
-**This task is for your understanding. This SDK is already installed in the app that you just downloaded**
-
-
-
-
-
- 
-
-
-
-
+**This task is for your understanding. The 4.8.6 iOS SDK is already configured with the Target clientcode and installed in the app that you just downloaded**
