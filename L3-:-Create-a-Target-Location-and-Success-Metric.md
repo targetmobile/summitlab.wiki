@@ -17,13 +17,13 @@ Your method looks like now
 ![](https://github.com/targetmobile/summitlab/blob/master/L327-Images/L327-L3-create-location-before.png)
 
 It should look this after you uncomment
-![](https://github.com/targetmobile/summitlab/blob/master/L327-Images/L327-L3-create-location-after.png)
+![](https://github.com/targetmobile/summitlab/blob/master/L327-Images/L327-L3-create-location-after-uncomment.png)
 
 b. Change the target location name.
 
 Here 'M5-welcome-message' is the name of the location. Change the prefix 'M5' with your unique user number eg:'E7'. This will show up in the content location dropdown in the UI.
 
-![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L3-create-location-after.png) 
+![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L3-create-location-change-name.png) 
 
 c. Hit Cmd + S to save the file. 
 
