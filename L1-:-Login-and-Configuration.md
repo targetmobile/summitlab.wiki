@@ -2,7 +2,7 @@ Now that you have downloaded the app and verified that it is running properly in
 
 ## Task 1 : Login to Adobe Mobile Services
 
-## Task 2 : Enable Target and Install SDK
+## Task 2 : Enable Target and Install the SDK
 
 **Target is already enabled in your account and the SDK is installed in the app that you just downloaded. This task is just for your understanding.** You can go to the corresponding screens in your account to follow along. Don't change the client code or other configuration. 
 
@@ -18,7 +18,7 @@ The clientcode is specific to your Target account and it is generally provided d
 
 ![](https://github.com/targetmobile/summitlab/blob/master/L327-Images/L327-L1-I2.png?raw=true)
 
-This task is for your understanding. This SDK is already installed in the app that you just downloaded
+**This task is for your understanding. This SDK is already installed in the app that you just downloaded**
 
 
 
