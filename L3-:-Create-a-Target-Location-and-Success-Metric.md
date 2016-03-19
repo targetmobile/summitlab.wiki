@@ -13,10 +13,11 @@ In this step you have to do two things
 
 a. Uncomment the code. You can select the block using your mouse or keyboard and hit Cmd + / to uncomment. 
 
-Your method looks like now
+Your method looks like this now
 ![](https://github.com/targetmobile/summitlab/blob/master/L327-Images/L327-L3-create-location-before.png)
 
-It should look this after you uncomment
+It should look this after you uncomment. Please note that the first four lines are still in green. Those are just instructions and leave it as it is. 
+
 ![](https://github.com/targetmobile/summitlab/blob/master/L327-Images/L327-L3-create-location-after-uncomment.png)
 
 b. Change the target location name.
@@ -33,17 +34,18 @@ Now, we have to register a success metric when the user taps the register button
 
 1. Navigate to RegistrationViewController.h
 
-2. Scroll down to makeMboxConfirm and uncomment the code. This call is a signal that the user has reached the registration page. 
-
 ![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L3-navigation-confirm.png)
 
+2. Scroll down to makeMboxConfirm and uncomment the code. This call is a signal that the user has reached the registration page. 
+
+Your method looks like this now
+![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L3-mbox-confirm-before.png)
+
+After you uncomment, it should look like this
+![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L3-mbox-confirm-after.png)
+
+
 3.  Hit Cmd + S to save the file. 
-
-
-
-
-
-
 
 
 
