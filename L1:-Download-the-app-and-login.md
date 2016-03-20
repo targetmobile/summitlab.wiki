@@ -24,6 +24,9 @@ If your simulator doesn't look like a phone, set the scale to 50%
 
 Go to [https://mobilemarketing.adobe.com/](https://mobilemarketing.adobe.com/)
 
+![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L1-login.png)
+
+
 Your username and password is on the paper provided to you. 
 
 If you have the demo app running in the simulator and you are logged in, congrats! You are all set to begin working on your lab objectives. 
