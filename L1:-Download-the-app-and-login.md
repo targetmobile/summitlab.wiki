@@ -1,4 +1,4 @@
-1) Open the URL (https://github.com/targetmobile/summitlab) bookmarked in the browser in a new tab. Click on ‘**Download Zip**’ as highlighted in the image below. 
+1) Open the URL (https://github.com/targetmobile/summitlab) bookmarked in the browser in a new tab. Click on ‘**Download ZIP**’ as highlighted in the image below. 
 
 ![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L1-download.png)
 
