@@ -6,14 +6,13 @@ The Adobe Mobile SDK contacts the Target server to get the content along with ot
 
 **Success Metric** is an action performed by the user that identifies if a specific activity was successful (eg: signing up, making a purchase, booking a ticket etc)
 
-
 ![](https://github.com/targetmobile/summitlab/blob/master/L327-Images/L327-L2-target-location.png?raw=true)
 
-In this image
+In this image, 
 
-Target Location is the content that shows below the register button. This particular user is offered free shipping until 6 PM. This location can be reused across multiple Target activities to run A/B tests and personalization. 
+*Target Location* is the content that shows below the register button. This particular user is offered free shipping until 6 PM. This location can be reused across multiple Target activities to run A/B tests and personalization. 
 
-Success Metric is the action performed by the user where the user taps the register button. 
+*Success Metric* is the action performed by the user where the user taps the register button. 
 
 ### Task 2 : Understand how Target works in the SDK
 
