@@ -54,4 +54,4 @@ Now you have added two experiences and you are allocating 50% traffic to each ex
 
 ![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L4-activity-final.png)
 
-
+You have now successfully created an A/B test!
