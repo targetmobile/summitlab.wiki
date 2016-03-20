@@ -52,6 +52,6 @@ Now you have added two experiences and you are allocating 50% traffic to each ex
 
 10) Your activity should look like this now. 
 
-![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L4-activity-final-view.png)
+![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L4-activity-final.png)
 
 
