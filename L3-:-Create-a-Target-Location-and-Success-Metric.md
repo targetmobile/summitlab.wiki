@@ -7,7 +7,7 @@ In this lesson, we are going to create a Target location and track a success met
 
 ![](https://github.com/targetmobile/summitlab/blob/master/L327-Images/L327-L3-navigation-call.png)
 
-2. Scroll down to the method with the name - (void)welcomeMessageCampaign. The code to create a Target Location is already in place. This snippet makes a call to the Target server and gets the content for that particular location. 
+2. Scroll down to the method with the name - **(void)welcomeMessageCampaign**. The code to create a Target Location is already in place. This snippet makes a call to the Target server and gets the content for that particular location. 
 
 In this step you have to do two things
 
@@ -38,12 +38,18 @@ Now, we have to register a success metric when the user taps the register button
 
 2. Scroll down to makeMboxConfirm and uncomment the code. This call is a signal that the user has reached the registration page. 
 
+Similar to the previous step, you have to do two tasks. 
+
+a. Uncomment the code block
 Your method looks like this now
 ![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L3-mbox-confirm-before.png)
 
 After you uncomment, it should look like this
 ![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L3-mbox-confirm-after.png)
 
+b. Change the success metric name. Here 'M5-user-registered' is the name of the success metric. Change the prefix 'M5' with your unique user number eg:'E7'. This will show up in the success metric dropdown in the UI.
+
+![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L3-mbox-confirm-change-name.png)
 
 3.  Hit Cmd + S to save the file. 
 
