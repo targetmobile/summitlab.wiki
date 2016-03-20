@@ -1,12 +1,12 @@
-1. Open the URL (https://github.com/targetmobile/summitlab) bookmarked in the browser in a new tab. Click on ‘**Download Zip**’ as highlighted in the image below. 
+1. 1. Open the URL (https://github.com/targetmobile/summitlab) bookmarked in the browser in a new tab. Click on ‘**Download Zip**’ as highlighted in the image below. 
 
 ![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L1-download.png)
 
-2. Double click the downloaded zipped file and you will see a folder titled L327. Open the L327 folder and double click on dailsdeals.xcodeproj
+1. 2. Double click the downloaded zipped file and you will see a folder titled L327. Open the L327 folder and double click on dailsdeals.xcodeproj
 
 ![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L1-open-project.png)
 
-3. The file will open in Xcode. Once Xcode opens, select ‘iPhone 6S’ on the top left corner as highlighted in the screenshot and click the ‘Play’ button. 
+1. 3. The file will open in Xcode. Once Xcode opens, select ‘iPhone 6S’ on the top left corner as highlighted in the screenshot and click the ‘Play’ button. 
 
 **This might take a minute or two the first time. Ignore all the warnings that show up in xcode. **
 
