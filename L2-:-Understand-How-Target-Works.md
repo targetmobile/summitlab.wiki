@@ -1,6 +1,6 @@
 The Adobe Mobile SDK contacts the Target server to get the content along with other data points to show the right experience to the user. 
 
-### Task 1 : Understand Target Locations and Success metrics
+### Understand Target Locations and Success metrics
 
 **Target Location** is also referred to as an mbox. An identified location in the app that is enabled for testing or personalization (eg: welcome message on the home screen). These locations are identified during the test creation process. 
 
@@ -14,6 +14,6 @@ In this image,
 
 *Success Metric* is the action performed by the user where the user taps the register button. 
 
-### Task 2 : Understand how Target works in the SDK
+### Understand how Target works in the SDK
 
 ![](https://github.com/targetmobile/summitlab/blob/master/L327-Images/L327-L2-how-target-mobile-works.png?raw=true)
