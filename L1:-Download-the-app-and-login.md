@@ -1,3 +1,5 @@
+### Download and run the app
+
 1) Open the URL (https://github.com/targetmobile/summitlab) bookmarked in the browser in a new tab. Click on ‘**Download ZIP**’ as highlighted in the image below. 
 
 ![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L1-download.png)
@@ -14,7 +16,7 @@ You now just ran the demo iOS app in an iPhone 6S simulator. You should now be s
 
 ![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L1-build-app.png)
 
-4) Login to Adobe Mobile Services
+### Login to Adobe Mobile Services
 
 Go to [https://mobilemarketing.adobe.com/](https://mobilemarketing.adobe.com/)
 
