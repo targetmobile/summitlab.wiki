@@ -6,13 +6,13 @@
 
 3) You will also see a message in the debug console. This is just another confirmation to let you know that the message came back from the Target server. 
 
-![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L5-debug-message-mbox.png)
+![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L5-debug-mbox.png)
 
 4). Tap the register button. You will now see the success metric fire. In our demo app, a registration flow isn't implemented. Just go back to the login screen. As soon as you tapped the register button, a message should have appeared in the debug window. 
 
 ![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L5-register-success.png)
 
-![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L5-debug-message-mbox-confirm.png)
+![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L5-debug-mbox-confirm.png)
 
 
 5) You have successfully created an A/B test and verified that it is working properly. 
