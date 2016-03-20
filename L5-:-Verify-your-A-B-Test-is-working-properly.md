@@ -1,12 +1,20 @@
-1. Go back to xcode. Open the debug window (View > Debug area > Show Debug area). Hit the play button. The app will open in the simulator. 
+1) Go back to xcode. Open the debug window (View > Debug area > Show Debug area) if it is already not open. **Click the play button**. The app will open in the simulator. 
 
-2. You should now see one of the two experiences that you set in the UI. 
+2) You should now see one of the two experiences that you set in the UI on your app. 
 
-3. You will also see a message in the debug console. This is a confirmation. 
+![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L5-experience-on-app.png)
 
-3. Tap the register button. 
+3) You will also see a message in the debug console. This is just another confirmation to let you know that the message came back from the Target server. 
 
-4. You will now see the success metric fire. 
+![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L5-debug-message-mbox.png)
 
-5. You have successfully created an A/B test. Let's stress this a lit bit more. Set one of the experiences to 100%. Repeat steps 1 to 5 and see what happens. 
+4). Tap the register button. You will now see the success metric fire. In our demo app, a registration flow isn't implemented. Just go back to the login screen. As soon as you tapped the register button, a message should have appeared in the debug window. 
+
+![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L5-register-success.png)
+
+![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L5-debug-message-mbox-confirm.png)
+
+
+5) You have successfully created an A/B test and verified that it is working properly. 
+
 
