@@ -14,6 +14,13 @@ You now just ran the demo iOS app in an iPhone 6S simulator. You should now be s
 
 ![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L1-build-app.png)
 
-If you have the demo app running in the simulator, congrats! You are all set to begin working on your lab objectives. 
+4) Login to Adobe Mobile Services
+
+Go to [https://mobilemarketing.adobe.com/](https://mobilemarketing.adobe.com/)
+Your username and password will be present on the paper provided to you. 
+
+If you have the demo app running in the simulator and you are logged in, congrats! You are all set to begin working on your lab objectives. 
 
 The first few objectives will walk you through the process of creating a simple A/B test on this app. **Even though we are using Xcode, you don’t have to know how to code to complete all the basic objectives.**. The advanced objectives require coding knowledge. 
+
+
