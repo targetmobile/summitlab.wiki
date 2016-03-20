@@ -44,7 +44,9 @@ Now you have added two experiences and you are allocating 50% traffic to each ex
 
 ![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L4-experiences.png)
 
-8) Type your success location (eg: m5-user-registered) in the success location box. This field is case sensitive as well and should exactly match what you tagged in xcode. 
+8) Type your success location (eg: M5-user-registered) in the success location box. This field is case sensitive as well and should exactly match what you tagged in xcode. 
+
+![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L4-success-metric.png)
 
 9) Save the activity, make sure you see the conformation message.   
 
