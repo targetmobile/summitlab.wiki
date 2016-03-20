@@ -20,7 +20,7 @@ You now just ran the demo iOS app in an iPhone 6S simulator. You should now be s
 
 Go to [https://mobilemarketing.adobe.com/](https://mobilemarketing.adobe.com/)
 
-Your username and password will be present on the paper provided to you. 
+Your username and password is on the paper provided to you. 
 
 If you have the demo app running in the simulator and you are logged in, congrats! You are all set to begin working on your lab objectives. 
 
