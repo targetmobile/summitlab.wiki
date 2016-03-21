@@ -18,7 +18,7 @@ Your method looks like this now
 
 It should look this after you uncomment. Please note that the first four lines are still in green. Those are just instructions and leave it as it is. 
 
-![](https://github.com/targetmobile/summitlab/blob/master/L327-Images/L327-L3-create-location-after-uncomment.png)
+![](https://github.com/targetmobile/summitlab/blob/master/L327-Images/L327-L3-create-location-after.png)
 
 b. Change the target location name.
 
