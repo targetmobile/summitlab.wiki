@@ -29,7 +29,7 @@ Here is a sample response from Target
     {
       "tntVal": 115110:0:0",
       "title":"Welcome Message",
-      "message":"Get Free Shipping Today!"
+      "message":"Get Free Shipping Today!"
     }
 
 ### Parse the JSON Object
