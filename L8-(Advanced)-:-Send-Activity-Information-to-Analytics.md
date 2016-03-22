@@ -18,15 +18,19 @@ ${campaign.id}:${campaign.recipe.id}:${campaign.recipe.trafficType}
       "message":"Get Free Shipping Today!"
     }
  
+Here is a screenshot from the UI
+![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L8-get-activity-info.png)
+
+
 3) This string will deliver a number (eg: 115110:0:0) in the response from Target. This indicates the Activity ID, experience ID, and traffic Type (used for 1:1). 
 
 Here is a sample response from Target
 
-{
-  "tntVal": 115110:0:0",
-  "title":"Welcome Message",
-  "message":"Get Free Shipping Today!"
-}
+    {
+      "tntVal": 115110:0:0",
+      "title":"Welcome Message",
+      "message":"Get Free Shipping Today!"
+    }
 
 ### Parse the JSON Object
 
