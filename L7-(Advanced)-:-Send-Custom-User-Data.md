@@ -35,7 +35,7 @@ Your call should look like this now
                                                                         parameters:targetParams];
 Your welcomeMessageCampaign method should look like this 
 
-
+![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L7-params.png)
 
 
 ### Verify the data
@@ -49,18 +49,6 @@ This will print detailed debug logs.
 
 4) Verify that the parameters are passed in the target call. Search for your target location name in your debug console. You will see a call to adobesummit027.tt.omtrdc.net with all the parameters that you just passed. 
 
+![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L7-debug.png)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+You can build audiences and restrict or target the display of content using these params in the Target Standard UI.
