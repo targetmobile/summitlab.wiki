@@ -9,40 +9,40 @@ In the experience, just add a string that you can use to switch the experience i
 
 2) Snippet for creating the target location
 
-`-(void)socialLoginCampaign`
-`{`
+`
+-(void)socialLoginCampaign
+{
     
-    `ADBTargetLocationRequest* locationRequest = [ADBMobile targetCreateRequestWithName:@"social-signup" defaultContent:@"Return this when inactive" parameters:nil];`
-    `[ADBMobile targetLoadRequest:locationRequest callback:^(NSString *content)`
+    ADBTargetLocationRequest* locationRequest = [ADBMobile targetCreateRequestWithName:@"social-signup" defaultContent:@"Return this when inactive" parameters:nil];
+    [ADBMobile targetLoadRequest:locationRequest callback:^(NSString *content)
      
-     `{`
-         `[self performSelectorOnMainThread:@selector(socialLoginCampaignChanges:) withObject:content waitUntilDone:NO];`
-     `}`
-     `];`
-    
-    
-`}`
+     {
+         [self performSelectorOnMainThread:@selector(socialLoginCampaignChanges:) withObject:content waitUntilDone:NO];
+     }
+     ];
+ }
+`
 
 3) Snippet for making the changes on the viewcontroller
 
-`-(void)socialLoginCampaignChanges: (NSString*) content`
-`{`
-    `NSLog(@"Response from Target (social-signup) --- %@", content);`
+`
+-(void)socialLoginCampaignChanges: (NSString*) content
+{
+    NSLog(@"Response from Target (social-signup) --- %@", content);
 
-    `if ([content isEqualToString:@"fb"])`
-    `{`
-        `_btnFacebook.hidden = NO;`
-    `}`
-    `else if ([content isEqualToString:@"tw"])`
-    `{`
-        `_btnTwitter.hidden = NO;`
-    `}`
-    `else if ([content isEqualToString:@"both-social"])`
-    `{`
-        `_btnFacebook.hidden = NO;`
-        `_btnTwitter.hidden = NO;`
-    `}`
-    
-`}`
+    if ([content isEqualToString:@"fb"])
+    {
+        _btnFacebook.hidden = NO;
+    }
+    else if ([content isEqualToString:@"tw"])
+    {
+        _btnTwitter.hidden = NO;
+    }
+    else if ([content isEqualToString:@"both-social"])
+    {
+        _btnFacebook.hidden = NO;
+        _btnTwitter.hidden = NO;
+    }
+`  
 
 Similarly, see if you can replace the logo on the login screen. Grab a dummy image from google images and add it to the supporting files folder. 
