@@ -23,7 +23,7 @@ In the 'Name' box type M5 Welcome Message Test where M5 is your unique number.
 
 6) In the content location box, type the name of your Target location that you created in the previous step. Eg: M5-welcome-message. The content location name is case sensitive. This should exactly match what you typed in xcode. 
 
-    Don't worry if your location name isn't showing up in the dropdown. Type in the exact name. 
+`Don't worry if your location name isn't showing up in the dropdown. Type in the exact name.`
 
 ![](https://raw.githubusercontent.com/targetmobile/summitlab/master/L327-Images/L327-L4-content-location.png)
 
