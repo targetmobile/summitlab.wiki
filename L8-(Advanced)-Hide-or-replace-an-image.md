@@ -25,24 +25,24 @@ In the experience, just add a string that you can use to switch the experience i
 
 3) Snippet for making the changes on the viewcontroller
 
-`
--(void)socialLoginCampaignChanges: (NSString*) content
-{
-    NSLog(@"Response from Target (social-signup) --- %@", content);
 
-    if ([content isEqualToString:@"fb"])
+    -(void)socialLoginCampaignChanges: (NSString*) content
     {
-        _btnFacebook.hidden = NO;
+        NSLog(@"Response from Target (social-signup) --- %@", content);
+
+        if ([content isEqualToString:@"fb"])
+        {
+            _btnFacebook.hidden = NO;
+        }
+        else if ([content isEqualToString:@"tw"])
+        {
+            _btnTwitter.hidden = NO;
+        }
+        else if ([content isEqualToString:@"both-social"])
+        {
+            _btnFacebook.hidden = NO;
+            _btnTwitter.hidden = NO;
     }
-    else if ([content isEqualToString:@"tw"])
-    {
-        _btnTwitter.hidden = NO;
-    }
-    else if ([content isEqualToString:@"both-social"])
-    {
-        _btnFacebook.hidden = NO;
-        _btnTwitter.hidden = NO;
-    }
-`  
+
 
 Similarly, see if you can replace the logo on the login screen. Grab a dummy image from google images and add it to the supporting files folder. 
