@@ -10,9 +10,7 @@
 
 3) The file will open in Xcode. Once Xcode opens, select ‘iPhone 6S’ on the top left corner as highlighted in the screenshot and click the ‘Play’ button. 
 
-<div class=foo style="color:#555;border-radius:10px;padding:10px 10px 10px 36px;margin:10px;">
-This might take a minute or two the first time. Ignore all the warnings that show up in xcode.
-</div>
+`This might take a minute or two the first time. Ignore all the warnings that show up in xcode.`
 
 You now just ran the demo iOS app in an iPhone 6S simulator. You should now be seeing something similar to this screenshot. The app running in the simulator is a fully functional app similar to the ones you can install on an iPhone. 
 
