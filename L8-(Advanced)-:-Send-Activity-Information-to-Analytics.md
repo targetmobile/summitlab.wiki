@@ -48,8 +48,8 @@ Add the parsed activity information (i.e tntVal in the above response) to your c
 
 For example, this call can be fired in the callback of the targetLoadRequest call
 
-[ADBMobile trackAction:@"Welcome Screen" 
-      data:@{@"&&tnt" : tntVal from response}];
+    [ADBMobile trackAction:@"Welcome Screen" 
+          data:@{@"&&tnt" : tntVal from response}];
 
-&&tnt is a reserved event key in the mobile SDK. The post-classification of the tntVal variable in Analytics works in the same way in the mobile SDK as it does in on the web (JavaScript). Once the information is processed in Analytics, you should be seeing friendly activity (campaign) and experience (recipe) names in the Analytics interface.
+`&&tnt` is a reserved event key in the mobile SDK. The post-classification of the tntVal variable in Analytics works in the same way in the mobile SDK as it does in on the web (JavaScript). Once the information is processed in Analytics, you should be seeing friendly activity (campaign) and experience (recipe) names in the Analytics interface.
 
