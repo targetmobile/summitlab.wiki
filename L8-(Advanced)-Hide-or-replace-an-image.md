@@ -13,11 +13,15 @@ In the experience, just add a string that you can use to switch the experience i
 -(void)socialLoginCampaign
 {
     
-    ADBTargetLocationRequest* locationRequest = [ADBMobile targetCreateRequestWithName:@"social-signup" defaultContent:@"Return this when inactive" parameters:nil];
+    ADBTargetLocationRequest* locationRequest = [ADBMobile targetCreateRequestWithName:@"social-signup"
+                                                                        defaultContent:@"Return this when inactive"
+                                                                        parameters:nil];
     [ADBMobile targetLoadRequest:locationRequest callback:^(NSString *content)
      
      {
-         [self performSelectorOnMainThread:@selector(socialLoginCampaignChanges:) withObject:content waitUntilDone:NO];
+         [self performSelectorOnMainThread:@selector(socialLoginCampaignChanges:)
+                                withObject:content
+                                waitUntilDone:NO];
      }
      ];
  }
