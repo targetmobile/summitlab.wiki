@@ -3,6 +3,7 @@ You can hide the twitter and facebook buttons on the login screen or replace the
 
 1) Here is a screenshot of an activity for testing the effectiveness of the social buttons on the login screen. 
 
+![](https://www.dropbox.com/s/6mffatkv5w3qdu7/L327-L9-image.png?dl=0)
 
 In the experience, just add a string that you can use to switch the experience in the app. For example, here is the experience content for 'Both Social'. Target will return this string if the user qualifies for this experience. The app should contain logic to decide what to do when this string is returned. 
 
