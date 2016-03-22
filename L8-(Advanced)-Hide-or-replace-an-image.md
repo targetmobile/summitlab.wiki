@@ -25,8 +25,7 @@ In the experience, just add a string that you can use to switch the experience i
 
 3) Snippet for making the changes on the viewcontroller
 
-`
--(void)socialLoginCampaignChanges: (NSString*) content
+`-(void)socialLoginCampaignChanges: (NSString*) content
 {
     NSLog(@"Response from Target (social-signup) --- %@", content);
 
