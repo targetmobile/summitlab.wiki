@@ -4,8 +4,6 @@ This demo account's report suite isn't enabled to receive Target information. Wh
 
 ### Obtain the Activity information 
 
-1. Obtain the Activity information 
-
 1) If you include this string in your experience content, Target will return the campaign information that you can send to Analytics.  
 
 ${campaign.id}:${campaign.recipe.id}:${campaign.recipe.trafficType} 
