@@ -14,7 +14,7 @@ Here is a sample dictionary. You can copy paste this inside (void)welcomeMessage
     NSDictionary *targetParams = [[NSDictionary alloc] initWithObjectsAndKeys:
                                   @"platinum",@"userLevel",
                                   @26500,@"userMiles",
-                                  @"1067007",@"entity.id"
+                                  @"1067007",@"entity.id",
                                   @"fashion",@"entity.categoryId",
                                   @"millenial", @"profile.user.persona",
                                   @"cohort_5", @"profile.user.cohort",
