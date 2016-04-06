@@ -67,7 +67,3 @@ Now, you have successfully created a target location and tagged a success metric
 
 
 
-
-
-
-
